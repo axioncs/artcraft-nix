@@ -12,16 +12,16 @@
     "debHash": "sha256-rmczCD0oGe/pgNdtQdGQjUD+SHu5pednkpK1P9jcSdc="
   },
   "filmcraft": {
-    "version": "0.20.1",
-    "srcHash": "sha256-efnUlfnS56t760z0hwQHGUtp4x7zzKnW6BJkyWwa1RQ=",
-    "cargoHash": "sha256-aQnPf3S3Mx/TsMNdbms2C2ACc4Zitggvw3PWcLEEZuI=",
-    "debHash": "sha256-VmfHUFyR0q2d48SssVywL8nxOPrnTc6cfF8IvCnts6g="
+    "version": "0.21.0",
+    "srcHash": "sha256-bcvDxOik8E+SOW2+N94RTl+mh/ewDGC3iJRTXiBi39g=",
+    "cargoHash": "sha256-LCZBFSMsuiRbRRuBXGk8cx9AiovlnCZZ08CtvxDzX8A=",
+    "debHash": "sha256-F0MFzpVf6bfIFgSIaR9m1natItJd0BbRkVs0OLjy3XE="
   },
   "lightcraft": {
-    "version": "0.21.1",
-    "srcHash": "sha256-2iqJCmah1bEVCxQ1VeiPWuhuHcR6U6gj6BYYUu4EcsY=",
-    "cargoHash": "sha256-TU5eFCjfZrpUTn9r/z5EOG5axvVMz5drG8be1GHjTMI=",
-    "debHash": "sha256-yR70e+xEmV2Zzljmx0ivn6arH/HBHenikOC4IxF22tE="
+    "version": "0.22.0",
+    "srcHash": "sha256-EKbSyyRlafkuAh2SUV91ig26sazj9ymUM5huyELT45c=",
+    "cargoHash": "sha256-0VAJdRwrIEl5gF0jEaNfz9A9wJwMXql2odjP/o5tYLw=",
+    "debHash": "sha256-44a2X3oGTu52RBqhiU/kHl+EDng9Ogx+1rXJY4u7e4U="
   },
   "pdfcraft": {
     "version": "0.22.0",
@@ -37,10 +37,10 @@
     "debHash": "sha256-eKUpl/iY/ufNgeUNV2g0iwI7ayZ9aUZJfZDlfNm2Lr4="
   },
   "designcraft": {
-    "version": "0.21.1",
-    "srcHash": "sha256-3uAGBkGuzy0MXbgX22fyTQoJjnBamxfX6dBD9xJ/b2Q=",
-    "cargoHash": "sha256-Ywce1EXWn9xMJSLpjoouWIdVOKR//yHye4GLJc0ZvXU=",
-    "debHash": "sha256-KeHZZWrEm46H7AtnXInBNXtEZXcF40fV4Aaib57mouY="
+    "version": "0.22.0",
+    "srcHash": "sha256-EilF0bqY7UXsERFDIFlx/HhjjYzsCVZc0PVgJ9+sFGU=",
+    "cargoHash": "sha256-EMMJ8/AJgFas9QwQ3JBzeaj0GDmlLTDhjrDumQ0EX0U=",
+    "debHash": "sha256-+PFYaGQWcMqGb6Bl4tQU1QudnEUt3qSsKokgQ8JC1Mc="
   },
   "wordcraft": {
     "version": "0.19.1",
@@ -55,22 +55,22 @@
     "debHash": "sha256-ohfH9lu1XvTXQX8cIEJE2XTyXWt3lHdyfEQIANglYIE="
   },
   "deckcraft": {
-    "version": "0.19.1",
-    "srcHash": "sha256-nJRJK8Q7RkKcGT+aDO8GYXRw3BToa/niaXZ+RyIiLAY=",
-    "cargoHash": "sha256-1UWnrMNzsnaCTGgco3KXjQUE6wdQRIA/yGu0ASirqS8=",
-    "debHash": "sha256-puv7SiMOVpyK6ISGEbuYEzeLNRVXvAe2lk2KNI0mRFk="
+    "version": "0.20.0",
+    "srcHash": "sha256-VnxdvFL2BnUz8tuuaynazPCet/RxPgy+uAv4kXY5AGk=",
+    "cargoHash": "sha256-JpncnX153QBLRVOLgAA0dhv20Xtju5SVFFCi1pxdBRw=",
+    "debHash": "sha256-UjIR1UCom/npdQ7Qjf5bAKNafDPosPujF11UJgG+WLc="
   },
   "cadcraft": {
-    "version": "0.20.1",
-    "srcHash": "sha256-VwytPvrzszX3a2Kvibu0luUhTXVNzhrEk049/0jnRP4=",
-    "cargoHash": "sha256-LgwdA0K8FhYvJFxXCNjm7y8m6A8qkayyMOgGFoxZS/E=",
-    "debHash": "sha256-jmrR9IfWzUTby3PNiO8e+1IlKiBxCU8sI6RopkGgb6o="
+    "version": "0.21.0",
+    "srcHash": "sha256-oFhz8D+FfKvoA81yuICfjnWFrDSBV5M+a66Yd46nKZ0=",
+    "cargoHash": "sha256-6DbzfpydH+dEGHaVZqQECLyzS+8D6Ek3mSFbXnJxDAc=",
+    "debHash": "sha256-ZCgFVA6bqbySrqkB5wIMDzDghDdSMn9BrxYMXcebHro="
   },
   "gridcraft": {
-    "version": "0.19.1",
-    "srcHash": "sha256-/dkhjj+BcL/+b/psYpRdO/vEG0zpiAt5fpIqkG7WLMw=",
-    "cargoHash": "sha256-vkNDu60fJy9GOqQSqZItees+XOmta1qB5x5ibm8nBuM=",
-    "debHash": "sha256-PpsJPuO+2LHwCOpWyNYOapaJDiQxe+K7uT5DHzydgRI="
+    "version": "0.20.0",
+    "srcHash": "sha256-rNTqRih+U5uqQX71btA+6i3mD0lDBv5WS8zBfq7VYXw=",
+    "cargoHash": "sha256-MY7wXgsN56KZfD17jvzUGlhUirce83R1KZp/VmsyOoo=",
+    "debHash": "sha256-0e9GQ5k6dwxTu5uIRVDdmRx5un6PQRdHULh2nGwGKVg="
   },
   "figcraft": {
     "version": "0.18.1",
