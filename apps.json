@@ -31,10 +31,10 @@
     "ciSkip": true
   },
   "effectcraft": {
-    "version": "0.25.1",
-    "srcHash": "sha256-KgWUNQ5GTgGeQoH6oDbLOq552ZNjiHE1cKo+Cx8s9wg=",
-    "cargoHash": "sha256-CBcFe+ceuQhsU4SNd48096EBbNfqvT86UANGr8kXBhM=",
-    "debHash": "sha256-eKUpl/iY/ufNgeUNV2g0iwI7ayZ9aUZJfZDlfNm2Lr4="
+    "version": "0.26.0",
+    "srcHash": "sha256-Aw+0Doy1xMDJQBpxgJhXE9l7f9rhbyvchFU4bJbwFeg=",
+    "cargoHash": "sha256-WHHS1MWMjwv8CrBilZWC2sNe3vUic0VW5g3Oc0ayEXE=",
+    "debHash": "sha256-sU6n5H0y10ReDRBzc1KLYZxJvM86lxXkALb1Yyte4NU="
   },
   "designcraft": {
     "version": "0.22.0",
@@ -49,10 +49,10 @@
     "debHash": "sha256-m6kT8FOrnLkWDQgPDI2wjByeuUs73H8sCg14TgNKW9U="
   },
   "soundcraft": {
-    "version": "0.20.1",
-    "srcHash": "sha256-Qew1WjgKWQ58OPZrhHVZRlKkj7u1EjwP9fgEOjKwfkw=",
-    "cargoHash": "sha256-rZzO2+VoVp/1nE/fHQ8hqsu7sFEVQX1AFMsPUOjRIK8=",
-    "debHash": "sha256-ohfH9lu1XvTXQX8cIEJE2XTyXWt3lHdyfEQIANglYIE="
+    "version": "0.21.0",
+    "srcHash": "sha256-B37KlWekM/jwxJFb6OWqb+iIIi37ANT//vjyQY5kFBM=",
+    "cargoHash": "sha256-zTDU/FU3BtH/ofgT+N6RBDuGNx+jeZG2GMoiKQ+JkBU=",
+    "debHash": "sha256-jlaJk6RtNXq+f5Q/hYTSOUhIKPBw6y28brwvHZ9sdQ4="
   },
   "deckcraft": {
     "version": "0.20.0",
