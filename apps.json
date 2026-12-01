@@ -6,10 +6,10 @@
     "debHash": "sha256-uqvc2+Rt8vcsz27MLpi+APvDPb1MHNlCY2KomkuV9nM="
   },
   "vectorcraft": {
-    "version": "0.24.1",
-    "srcHash": "sha256-d6euwjY0zs+JW7hM2Sqgsb+nHoLps7JhmDCGo24elHc=",
-    "cargoHash": "sha256-K5Pm4G+8alH0mtyu6kyWP7/wc+OPmI1JBp15wvBKsb0=",
-    "debHash": "sha256-rmczCD0oGe/pgNdtQdGQjUD+SHu5pednkpK1P9jcSdc="
+    "version": "0.25.1",
+    "srcHash": "sha256-Vv6DQ9sTsjU/U0a1eGi/utv/A/EWh/NqFJkBaj5Kjy0=",
+    "cargoHash": "sha256-nUSotCsISjmmqETcFMBTMiELymQA4ZR/06iSUKi30Zw=",
+    "debHash": "sha256-F+i4XDgCJF0Ag6SpJmS1njFdyBzKbS8LX23/rTDYNZ0="
   },
   "filmcraft": {
     "version": "0.21.0",
@@ -24,10 +24,10 @@
     "debHash": "sha256-44a2X3oGTu52RBqhiU/kHl+EDng9Ogx+1rXJY4u7e4U="
   },
   "pdfcraft": {
-    "version": "0.22.0",
-    "srcHash": "sha256-6v1x0XPMBkeZfQviH0S9V1KG3jFNCbAAtFHkugtWZ2g=",
-    "cargoHash": "sha256-1cPcxGa8I25Heg8uzY4r3KwYgyPJEzkONjzDSIhythw=",
-    "debHash": "sha256-p+DngeVa3GM7aLQX7JhgEVzKosxjZYjxg64D5mpe3Ns=",
+    "version": "0.23.0",
+    "srcHash": "sha256-C94VWIgdomQXq5kUxhBwd2l+DFKcMWZeqm2+41RtAVo=",
+    "cargoHash": "sha256-dnMmJ9VHPpo2nGcmTacZwOfsRFfqygum9Zi3B0+J8vY=",
+    "debHash": "sha256-VF2wDGSBzLJsF9fPaOGfN6XXTJilI0hY+86Dx4MW1CA=",
     "ciSkip": true
   },
   "effectcraft": {
