@@ -24,10 +24,10 @@
     "debHash": "sha256-44a2X3oGTu52RBqhiU/kHl+EDng9Ogx+1rXJY4u7e4U="
   },
   "pdfcraft": {
-    "version": "0.23.1",
-    "srcHash": "sha256-2Qkuzall+VKonPWw3joFYtlVq/eri5hFhgS+avOeoPc=",
-    "cargoHash": "sha256-Lv0SSPqxq0lJE3zb0JCQKz1hSjnSThdxZnkqb54fO04=",
-    "debHash": "sha256-MkS8z2me167zL7gK9+S11nMf5U5YIqXVvvjUFjZ6ciM=",
+    "version": "0.23.2",
+    "srcHash": "sha256-vtTyfe4I65pcPxSBg9jaXex8LF9s23sFitPBT3/GXOw=",
+    "cargoHash": "sha256-XmJ1BXzxoIokmqZmYdVOMMfn2XkcVBwjH9N8ZlraGOs=",
+    "debHash": "sha256-o7uUxkXQ+nf8lI2s8hGZvdP9mBLw1QYmipdQdjXjRPg=",
     "ciSkip": true
   },
   "effectcraft": {
