@@ -6,10 +6,10 @@
     "debHash": "sha256-uqvc2+Rt8vcsz27MLpi+APvDPb1MHNlCY2KomkuV9nM="
   },
   "vectorcraft": {
-    "version": "0.25.1",
-    "srcHash": "sha256-Vv6DQ9sTsjU/U0a1eGi/utv/A/EWh/NqFJkBaj5Kjy0=",
-    "cargoHash": "sha256-nUSotCsISjmmqETcFMBTMiELymQA4ZR/06iSUKi30Zw=",
-    "debHash": "sha256-F+i4XDgCJF0Ag6SpJmS1njFdyBzKbS8LX23/rTDYNZ0="
+    "version": "0.25.2",
+    "srcHash": "sha256-ghy/ws5FbLHHXQVSOygEvDLVjsHgy4co0nhirJjmElE=",
+    "cargoHash": "sha256-BcFnqi6aqCiwZtjcWg84yYv53OpMQiCjquxAdq5Lylc=",
+    "debHash": "sha256-B76Ob/2DhgNEzsy/5Z7sPxxctHzZixp+3knui/ItDyY="
   },
   "filmcraft": {
     "version": "0.21.0",
