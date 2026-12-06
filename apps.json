@@ -73,9 +73,9 @@
     "debHash": "sha256-0e9GQ5k6dwxTu5uIRVDdmRx5un6PQRdHULh2nGwGKVg="
   },
   "figcraft": {
-    "version": "0.19.0",
-    "srcHash": "sha256-VGO31QeDXRy37VcG1HPifvA7iBVHWqb6zntTrBRRgGg=",
-    "cargoHash": "sha256-yFTb7j6Lux8jXE2ZEDvYqT3TmeIIUdoix9h+4l9Wbew=",
-    "debHash": "sha256-F67vC/8xBa4xXZ9LKreTq53LQs7m9jT64MAQc9wCFqU="
+    "version": "0.20.0",
+    "srcHash": "sha256-vcvNrNpdFQax5gHxdKYmHoQA6qP/t3+eSxmdXcJI41A=",
+    "cargoHash": "sha256-rFFe6BVyX3Hks53i1uLtU9gfnrGGB+b0Bd8//Hu5kfc=",
+    "debHash": "sha256-+CgCLoE4AfmQ/Aa1fxOSu0yxKwrrEbqaAJwr6IVwGpg="
   }
 }
