@@ -1,9 +1,9 @@
 {
   "photocraft": {
-    "version": "0.24.1",
-    "srcHash": "sha256-WaqjNvUuP+95tqvdwtX3URHCWSRV3OEK7UQOtHGY90w=",
-    "cargoHash": "sha256-7e3Aw8bk3pwQ3bUy1xOagIeyQMMP+Tt3kuaeggoVD+M=",
-    "debHash": "sha256-fE6GVtYfVo/SOVvsDiL2M8Sx11eA/neVxvWJlU5vxG0="
+    "version": "0.24.2",
+    "srcHash": "sha256-1r969AFHATy0sTjewUwcA0Bt51Xmo/9HVpGWEjy8DZA=",
+    "cargoHash": "sha256-2zSsHiGb261PiWfwgYhhemaWrGW6T22jbnqtX1teu78=",
+    "debHash": "sha256-yDbWI3nCx7/DDlFrNGK0Ou8GqghyVjsSekcQ0R8DtFc="
   },
   "vectorcraft": {
     "version": "0.25.2",
@@ -12,10 +12,10 @@
     "debHash": "sha256-B76Ob/2DhgNEzsy/5Z7sPxxctHzZixp+3knui/ItDyY="
   },
   "filmcraft": {
-    "version": "0.21.0",
-    "srcHash": "sha256-bcvDxOik8E+SOW2+N94RTl+mh/ewDGC3iJRTXiBi39g=",
-    "cargoHash": "sha256-LCZBFSMsuiRbRRuBXGk8cx9AiovlnCZZ08CtvxDzX8A=",
-    "debHash": "sha256-F0MFzpVf6bfIFgSIaR9m1natItJd0BbRkVs0OLjy3XE="
+    "version": "0.21.1",
+    "srcHash": "sha256-cim0WQ84/2qYfCwxuq9BxA2UfxqJ3VIp1DaMgMvqpO0=",
+    "cargoHash": "sha256-Zh9mWINHTHz6mJzuexMMIILpEuECc15XtiEsiUzJwJk=",
+    "debHash": "sha256-NkQ5PbSNUs4wA3jMuuR33QXQyTm3UDzWOyxYirqMuoE="
   },
   "lightcraft": {
     "version": "0.22.0",
@@ -43,10 +43,10 @@
     "debHash": "sha256-+PFYaGQWcMqGb6Bl4tQU1QudnEUt3qSsKokgQ8JC1Mc="
   },
   "wordcraft": {
-    "version": "0.20.1",
-    "srcHash": "sha256-tXWagZIf1DrK87rNcMGxp9jLva3fEimEDpJrTWHECqk=",
-    "cargoHash": "sha256-aSvBc2Kmfo5Qf54SyPXHgnfXEgarTZTQL2OyxqzqOZE=",
-    "debHash": "sha256-rS3vN/BDvcCTCfEfsl2rrOXhKhXKI9AJG+gu1nF/LEg="
+    "version": "0.20.2",
+    "srcHash": "sha256-PqwRU/OWkIuonCTt8viE9OtkVBHwy7zgHF9c0FYWtJQ=",
+    "cargoHash": "sha256-Ju87zmAIyHa6GgP5WjEXKUWtCWr5O2gsoa8kXHc4syg=",
+    "debHash": "sha256-816dzgmaXLBIM+b3U1aQAkTfPN+AO7WGAhANuYkWzPU="
   },
   "soundcraft": {
     "version": "0.21.0",
