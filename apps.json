@@ -1,15 +1,15 @@
 {
   "photocraft": {
-    "version": "0.24.2",
-    "srcHash": "sha256-1r969AFHATy0sTjewUwcA0Bt51Xmo/9HVpGWEjy8DZA=",
-    "cargoHash": "sha256-2zSsHiGb261PiWfwgYhhemaWrGW6T22jbnqtX1teu78=",
-    "debHash": "sha256-yDbWI3nCx7/DDlFrNGK0Ou8GqghyVjsSekcQ0R8DtFc="
+    "version": "0.24.3",
+    "srcHash": "sha256-avXyDez3E27IY/sMsX3NnpfQrF+rw9ES7Zr/eOdya1Y=",
+    "cargoHash": "sha256-QJnecqADlROFqo3W/MP5D3ZtE2/GR4TzGpGWOW8R0ac=",
+    "debHash": "sha256-+OZBoOt1kRLXWAh755oHgYqK6Sz4Dh2qb7qS/xaiUkk="
   },
   "vectorcraft": {
-    "version": "0.25.2",
-    "srcHash": "sha256-ghy/ws5FbLHHXQVSOygEvDLVjsHgy4co0nhirJjmElE=",
-    "cargoHash": "sha256-BcFnqi6aqCiwZtjcWg84yYv53OpMQiCjquxAdq5Lylc=",
-    "debHash": "sha256-B76Ob/2DhgNEzsy/5Z7sPxxctHzZixp+3knui/ItDyY="
+    "version": "0.25.3",
+    "srcHash": "sha256-8tuO9rGVCdVUFtCr0u1x/NREXoJxoNjN6HcrtuZbues=",
+    "cargoHash": "sha256-WsTk2z40xWDPWxd0X/oDmUnqBd/qy/n+xvy6N7GCIFY=",
+    "debHash": "sha256-X2gzrZyZb7d2ZpBepNx6x1elkVrXoJkmRmAXINY+TsQ="
   },
   "filmcraft": {
     "version": "0.21.1",
