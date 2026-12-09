@@ -43,10 +43,10 @@
     "debHash": "sha256-+PFYaGQWcMqGb6Bl4tQU1QudnEUt3qSsKokgQ8JC1Mc="
   },
   "wordcraft": {
-    "version": "0.20.2",
-    "srcHash": "sha256-PqwRU/OWkIuonCTt8viE9OtkVBHwy7zgHF9c0FYWtJQ=",
-    "cargoHash": "sha256-Ju87zmAIyHa6GgP5WjEXKUWtCWr5O2gsoa8kXHc4syg=",
-    "debHash": "sha256-816dzgmaXLBIM+b3U1aQAkTfPN+AO7WGAhANuYkWzPU="
+    "version": "0.21.0",
+    "srcHash": "sha256-Qos4vrmK4DX8ZWrdjS/Y64/DbUxWjj3WgOE62qlUkg8=",
+    "cargoHash": "sha256-a58tG5ymz3kNeEwjGXchuc43pWskIN+MD/ToOCoy9Rw=",
+    "debHash": "sha256-E5zGVudfsaTJRd7OKXh30MJMCROPWOWKBDGWX/S3s1Y="
   },
   "soundcraft": {
     "version": "0.21.0",
