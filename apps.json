@@ -1,9 +1,9 @@
 {
   "photocraft": {
-    "version": "0.24.3",
-    "srcHash": "sha256-avXyDez3E27IY/sMsX3NnpfQrF+rw9ES7Zr/eOdya1Y=",
-    "cargoHash": "sha256-QJnecqADlROFqo3W/MP5D3ZtE2/GR4TzGpGWOW8R0ac=",
-    "debHash": "sha256-+OZBoOt1kRLXWAh755oHgYqK6Sz4Dh2qb7qS/xaiUkk="
+    "version": "0.24.4",
+    "srcHash": "sha256-lFkiJSUyxBIMVBR9hEwdRHTNuVktnwsZIPG2hjWHG4w=",
+    "cargoHash": "sha256-jtUjeEJ6bGWaraFs4RJKKITusGyw1EFgS0w4S+/mYQM=",
+    "debHash": "sha256-mTFhnuaop2xChBYQ7Hwsl+6faB2RzU5P4Ht5dG/UC1c="
   },
   "vectorcraft": {
     "version": "0.25.3",
