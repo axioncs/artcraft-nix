@@ -1,5 +1,5 @@
 {
-  description = "ArtCraft Crafting Apps: source and .deb packages";
+  description = "ArtCraft Crafting Apps: .deb packages";
 
   nixConfig = {
     extra-substituters = [ "https://artcraft-nix.cachix.org" ];
@@ -20,7 +20,6 @@
         let
           mk = import ./lib.nix { pkgs = p; };
           per = name: a: {
-            "${name}-src" = mk.src name a;
             "${name}-deb" = mk.deb name a;
             "${name}" = mk.deb name a;
           };

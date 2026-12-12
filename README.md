@@ -14,7 +14,6 @@ The apps are early-stage (alpha) software. Expect bugs and missing features.
   - [Home Manager](#home-manager)
   - [nix profile](#nix-profile)
   - [Dev shell](#dev-shell)
-- [Choosing between -deb and -src](#choosing-between--deb-and--src)
 - [Binary cache](#binary-cache)
 - [Pinning and updating](#pinning-and-updating)
 - [Limitations](#limitations)
@@ -24,12 +23,11 @@ The apps are early-stage (alpha) software. Expect bugs and missing features.
 
 Apps: `photocraft`, `vectorcraft`, `filmcraft`, `lightcraft`, `pdfcraft`, `effectcraft`, `designcraft`, `wordcraft`, `soundcraft`, `deckcraft`, `cadcraft`, `gridcraft`, `figcraft`.
 
-Every app `<name>` provides three outputs:
+Every app `<name>` provides two outputs:
 
 | Output | Description |
 |---|---|
 | `<name>-deb` | Upstream release `.deb`, unpacked and patched with autoPatchelf. Includes desktop file, icons and mime data. No compiling. |
-| `<name>-src` | Built from the upstream source tag with `buildRustPackage`. Binaries only. |
 | `<name>` | Alias for `<name>-deb`. |
 
 Platform: `x86_64-linux`.
@@ -38,7 +36,6 @@ Platform: `x86_64-linux`.
 
 ```sh
 nix run github:axioncs/artcraft-nix#vectorcraft
-nix run github:axioncs/artcraft-nix#vectorcraft-src
 ```
 
 ## Use in your own flake
@@ -86,13 +83,13 @@ modules = [
   ({ pkgs, ... }: {
     environment.systemPackages = with pkgs.artcraft; [
       photocraft
-      vectorcraft-src
+      vectorcraft
     ];
   })
 ];
 ```
 
-With the overlay, packages are built against your `pkgs`. The `-src` variants then differ from the CI builds and will not hit the binary cache.
+With the overlay, packages are built against your `pkgs`, so they differ from the CI builds and will not hit the binary cache.
 
 ### Home Manager
 
@@ -125,16 +122,11 @@ devShells.x86_64-linux.default = pkgs.mkShell {
 
 ### About `follows`
 
-Do not set `inputs.artcraft.inputs.nixpkgs.follows`. It changes the build inputs of the `-src` packages, so they no longer match the cached store paths and compile locally. The `-deb` packages are cheap either way.
-
-## Choosing between -deb and -src
-
-- `-deb`: use this day to day. Fast, includes desktop entries and icons, and ships the upstream-built binaries.
-- `-src`: use it if you want builds from source. First build takes about 10 minutes per app unless it comes from the binary cache. Installs only the binaries.
+Do not set `inputs.artcraft.inputs.nixpkgs.follows`. It changes the build inputs, so packages no longer match the cached store paths and build locally (the deb builds are cheap either way).
 
 ## Binary cache
 
-CI pushes the `-src` builds to Cachix. Add this to your NixOS config:
+CI pushes the deb builds to Cachix. Add this to your NixOS config:
 
 ```nix
 nix.settings = {
@@ -160,7 +152,6 @@ Versions are recorded in `apps.json`, so a flake lock pins exact app versions an
 
 - `x86_64-linux` only.
 - Not affiliated with ArtCraft or storytold.
-- `pdfcraft-src` currently fails to build (rustc/LLVM intrinsic mismatch in `rten-gemm`). Use `pdfcraft-deb`.
 
 ## License
 

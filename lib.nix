@@ -8,30 +8,6 @@ let
     stdenv.cc.cc.lib
   ];
 in {
-  src = name: a:
-    let pname = a.pname or name; in
-    pkgs.rustPlatform.buildRustPackage {
-      inherit pname;
-      version = a.version;
-      src = pkgs.fetchFromGitHub {
-        owner = "storytold";
-        repo = a.repo or name;
-        rev = "v${a.version}";
-        hash = h a.srcHash;
-      };
-      cargoHash = h a.cargoHash;
-      cargoBuildFlags = [ "-p" pname ];
-      doCheck = false;
-      nativeBuildInputs = with pkgs; [ pkg-config makeWrapper ];
-      buildInputs = runtimeLibs;
-      postFixup = ''
-        for b in $out/bin/*; do
-          wrapProgram $b --prefix LD_LIBRARY_PATH : ${lib.makeLibraryPath runtimeLibs}
-        done
-      '';
-      meta.mainProgram = pname;
-    };
-
   deb = name: a:
     let pname = a.pname or name; repo = a.repo or name; in
     pkgs.stdenv.mkDerivation {
