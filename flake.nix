@@ -1,13 +1,6 @@
 {
   description = "ArtCraft Crafting Apps: .deb packages";
 
-  nixConfig = {
-    extra-substituters = [ "https://artcraft-nix.cachix.org" ];
-    extra-trusted-public-keys = [
-      "artcraft-nix.cachix.org-1:v9VqEk5AUclIqU2uaeWTNZOse05p4z2Lq7TJjiu7jM0="
-    ];
-  };
-
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
   outputs = { self, nixpkgs }:

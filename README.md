@@ -14,7 +14,6 @@ The apps are early-stage (alpha) software. Expect bugs and missing features.
   - [Home Manager](#home-manager)
   - [nix profile](#nix-profile)
   - [Dev shell](#dev-shell)
-- [Binary cache](#binary-cache)
 - [Pinning and updating](#pinning-and-updating)
 - [Limitations](#limitations)
 - [License](#license)
@@ -89,7 +88,7 @@ modules = [
 ];
 ```
 
-With the overlay, packages are built against your `pkgs`, so they differ from the CI builds and will not hit the binary cache.
+With the overlay, packages are built against your `pkgs`, so they differ from the CI builds.
 
 ### Home Manager
 
@@ -122,22 +121,7 @@ devShells.x86_64-linux.default = pkgs.mkShell {
 
 ### About `follows`
 
-Do not set `inputs.artcraft.inputs.nixpkgs.follows`. It changes the build inputs, so packages no longer match the cached store paths and build locally (the deb builds are cheap either way).
-
-## Binary cache
-
-CI pushes the deb builds to Cachix. Add this to your NixOS config:
-
-```nix
-nix.settings = {
-  extra-substituters = [ "https://artcraft-nix.cachix.org" ];
-  extra-trusted-public-keys = [
-    "artcraft-nix.cachix.org-1:v9VqEk5AUclIqU2uaeWTNZOse05p4z2Lq7TJjiu7jM0="
-  ];
-};
-```
-
-Nix ignores the flake's own `nixConfig` unless your user is a trusted user, so set it in the system config. You can also run `cachix use artcraft-nix` with the Cachix CLI.
+Do not set `inputs.artcraft.inputs.nixpkgs.follows`. It changes the build inputs and therefore the resulting store paths (the deb builds are cheap either way).
 
 ## Pinning and updating
 
