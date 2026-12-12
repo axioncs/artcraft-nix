@@ -43,6 +43,7 @@ Add the input:
 
 ```nix
 inputs.artcraft.url = "github:axioncs/artcraft-nix";
+inputs.artcraft.inputs.nixpkgs.follows = "nixpkgs";
 ```
 
 ### NixOS: direct package reference
@@ -54,6 +55,7 @@ Recommended. Uses the exact builds CI caches.
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     artcraft.url = "github:axioncs/artcraft-nix";
+    artcraft.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs = { nixpkgs, artcraft, ... }: {
@@ -118,10 +120,6 @@ devShells.x86_64-linux.default = pkgs.mkShell {
   packages = [ artcraft.packages.x86_64-linux.pdfcraft ];
 };
 ```
-
-### About `follows`
-
-Do not set `inputs.artcraft.inputs.nixpkgs.follows`. It changes the build inputs and therefore the resulting store paths (the deb builds are cheap either way).
 
 ## Pinning and updating
 
