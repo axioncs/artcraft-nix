@@ -12,8 +12,8 @@
     "debHash": "sha256-NkQ5PbSNUs4wA3jMuuR33QXQyTm3UDzWOyxYirqMuoE="
   },
   "lightcraft": {
-    "version": "0.22.0",
-    "debHash": "sha256-44a2X3oGTu52RBqhiU/kHl+EDng9Ogx+1rXJY4u7e4U="
+    "version": "0.23.0",
+    "debHash": "sha256-V11Eb9tpAdjircKPs/FMzOLyd84s5vcLMHuBbT4W8ec="
   },
   "pdfcraft": {
     "version": "0.23.2",
