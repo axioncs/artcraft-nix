@@ -40,8 +40,8 @@
     "debHash": "sha256-UjIR1UCom/npdQ7Qjf5bAKNafDPosPujF11UJgG+WLc="
   },
   "cadcraft": {
-    "version": "0.21.0",
-    "debHash": "sha256-ZCgFVA6bqbySrqkB5wIMDzDghDdSMn9BrxYMXcebHro="
+    "version": "0.22.1",
+    "debHash": "sha256-HDoO+tIa7hw0gVuNcBRRzMFGQTzLWXJxcexLGvo5TAM="
   },
   "gridcraft": {
     "version": "0.20.0",
