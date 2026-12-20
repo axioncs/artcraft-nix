@@ -24,8 +24,8 @@
     "debHash": "sha256-sU6n5H0y10ReDRBzc1KLYZxJvM86lxXkALb1Yyte4NU="
   },
   "designcraft": {
-    "version": "0.22.0",
-    "debHash": "sha256-+PFYaGQWcMqGb6Bl4tQU1QudnEUt3qSsKokgQ8JC1Mc="
+    "version": "0.23.0",
+    "debHash": "sha256-ryzdWkV+xADDkX6C1DyIZ9X0DNZ6guvIcO4+s+twJLs="
   },
   "wordcraft": {
     "version": "0.21.0",
