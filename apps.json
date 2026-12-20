@@ -20,8 +20,8 @@
     "debHash": "sha256-o7uUxkXQ+nf8lI2s8hGZvdP9mBLw1QYmipdQdjXjRPg="
   },
   "effectcraft": {
-    "version": "0.26.0",
-    "debHash": "sha256-sU6n5H0y10ReDRBzc1KLYZxJvM86lxXkALb1Yyte4NU="
+    "version": "0.27.0",
+    "debHash": "sha256-t6M4R5fXoXHWx0Pkyj6hcZGzwFiRY/qj0ne2nIEqKJc="
   },
   "designcraft": {
     "version": "0.23.0",
