@@ -28,8 +28,8 @@
     "debHash": "sha256-ryzdWkV+xADDkX6C1DyIZ9X0DNZ6guvIcO4+s+twJLs="
   },
   "wordcraft": {
-    "version": "0.21.0",
-    "debHash": "sha256-E5zGVudfsaTJRd7OKXh30MJMCROPWOWKBDGWX/S3s1Y="
+    "version": "0.22.0",
+    "debHash": "sha256-ygkj0gtQ/i1Wp6wrZj0RN1IABo5NjliBYmfEdZ3voZs="
   },
   "soundcraft": {
     "version": "0.21.0",
