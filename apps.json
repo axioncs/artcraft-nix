@@ -36,8 +36,8 @@
     "debHash": "sha256-jlaJk6RtNXq+f5Q/hYTSOUhIKPBw6y28brwvHZ9sdQ4="
   },
   "deckcraft": {
-    "version": "0.20.0",
-    "debHash": "sha256-UjIR1UCom/npdQ7Qjf5bAKNafDPosPujF11UJgG+WLc="
+    "version": "0.21.0",
+    "debHash": "sha256-3SCHQpoVI9zsi0C89Ii50WjzRzJimiKZA/+hRes25pA="
   },
   "cadcraft": {
     "version": "0.22.1",
